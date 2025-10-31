@@ -1,0 +1,66 @@
+[
+  {
+    "device_id": "DEV001",
+    "status": "Active",
+    "last_update": "2025-10-20 10:00:00",
+    "config_version": "v2.1.1",
+    "security_patches": 8,
+    "network_zone": "Internal"
+  },
+  {
+    "device_id": "DEV002",
+    "status": "Maintenance",
+    "last_update": "2024-12-01 15:30:00",
+    "config_version": "v2.1.0",
+    "security_patches": 6,
+    "network_zone": "Internal"
+  },
+  {
+    "device_id": "DEV003",
+    "status": "Active",
+    "last_update": "2025-09-01 09:15:00",
+    "config_version": "v1.5.0",
+    "security_patches": 9,
+    "network_zone": "Public"
+  },
+  {
+    "device_id": "DEV004",
+    "status": "Active",
+    "last_update": "2025-08-15 11:00:00",
+    "config_version": "v2.1.1",
+    "security_patches": 3,
+    "network_zone": "DMZ"
+  },
+  {
+    "device_id": "DEV005",
+    "status": "Decommissioned",
+    "last_update": "2025-01-05 18:45:00",
+    "config_version": "v2.0.0",
+    "security_patches": 2,
+    "network_zone": "Internal"
+  },
+  {
+    "device_id": "DEV006",
+    "status": "Active",
+    "last_update": "2025-10-25 08:00:00",
+    "config_version": "v2.1.0",
+    "security_patches": 5,
+    "network_zone": "DMZ"
+  },
+  {
+    "device_id": "DEV007",
+    "status": "Maintenance",
+    "last_update": "2025-05-10 12:00:00",
+    "config_version": "v2.1.1",
+    "security_patches": 12,
+    "network_zone": "Internal"
+  },
+  {
+    "device_id": "DEV008",
+    "status": "Active",
+    "last_update": "2025-09-05 14:00:00",
+    "config_version": "v1.8.0",
+    "security_patches": 1,
+    "network_zone": "Public"
+  }
+]
